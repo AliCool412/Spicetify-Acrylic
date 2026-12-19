@@ -50,7 +50,7 @@ body,
   border: none !important;
 }
 
-/* This is for the main view and playback bar being a bit less translucent than the rest */
+/* This is for the main view and playback bar being a bit less translucent than the rest. */
 
 .main-contextMenu-menu,
 .main-dropDown-dropDownMenu,
