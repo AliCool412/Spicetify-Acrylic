@@ -348,7 +348,7 @@ input[type="checkbox"] + *{
 
 /* This is for toggles. */
 
-[aria-modal="true"] {
+*:has(> * > * > * > [data-testid="search-modal-input"]) {
   background: transparent !important;
   box-shadow: none !important;
   --spice-player: transparent !important;
@@ -360,7 +360,7 @@ input[type="checkbox"] + *{
   border-radius: 0px !important;
 }
 
-[aria-modal="true"] *{
+*:has(> * > * > * > [data-testid="search-modal-input"]) *{
   --spice-player: transparent !important;
 }
 
